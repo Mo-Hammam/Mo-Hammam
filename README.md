@@ -1,13 +1,14 @@
 # 👋 Hi, I'm Mohamed
 
-### 🚀 C++ & Flutter Developer
+### SoftwareEngigneer, Flutter Developer
 
 ---
 
 ## 🧠 About Me
 
-* 💻 I build Desktop Apps using Qt
+
 * 📱 Learning Flutter for Mobile Apps
+* 💻 I build Desktop Apps using Qt
 * 🧩 Strong in OOP & Problem Solving
 * 🔥 Always improving and building projects
 
