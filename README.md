@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mohamed
 
-### SoftwareEngigneer, Flutter Developer
+### software engineer, Flutter Developer
 
 ---
 
