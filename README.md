@@ -34,10 +34,10 @@
 
 ## 🔥 Projects
 
+📱 Flutter Apps
 * 📚 Library Management System (C++)
 * 🤖 Telegram Bot (C++)
-* 🖥️ Qt GUI Applications (Coming Soon)
-* 📱 Flutter Apps (Coming Soon)
+* 🖥️ Qt GUI Applications 
 
 ---
 
